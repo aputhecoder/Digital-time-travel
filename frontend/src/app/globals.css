@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #faf7f0;
+  --bg-parchment: #f2ece0;
+  --bg-parchment-deep: #e6ddcb;
+  --text-charcoal: #1e1d1a;
+  --text-muted: #575249;
+  --accent-terracotta: #a44a3f;
+  --accent-bronze: #9c7a3c;
+  --accent-forest: #2f4f3e;
+  --border-museum: #d8ceba;
+}
+
+@theme inline {
+  --color-ivory: var(--bg-ivory);
+  --color-parchment: var(--bg-parchment);
+  --color-charcoal: var(--text-charcoal);
+  --color-terracotta: var(--accent-terracotta);
+  --color-bronze: var(--accent-bronze);
+  --color-forest: var(--accent-forest);
+  --font-serif: var(--font-cormorant), var(--font-bengali-serif), Georgia, serif;
+  --font-sans: var(--font-inter), var(--font-bengali-sans), system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
+  font-family: var(--font-sans);
+}
+
+/* Custom museum scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-parchment);
+}
+::-webkit-scrollbar-thumb {
+  background: #c2b59b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-bronze);
+}
